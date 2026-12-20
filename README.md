@@ -125,3 +125,7 @@ Pastikan perangkat Android sudah mengaktifkan **USB Debugging** dan terdeteksi o
 - **Jangan pernah commit** `keystore.properties`, `*.jks`, `*.keystore`, atau `local.properties` ke repositori.
 - File-file tersebut sudah otomatis dikecualikan di [.gitignore](.gitignore).
 - Backup data akun Anda secara berkala menggunakan fitur **Backup Terenkripsi** di dalam aplikasi karena `allowBackup` dinonaktifkan.
+
+## Lisensi
+
+Proyek ini dilisensikan di bawah **MIT License**. Lihat file [LICENSE](LICENSE) untuk detail selengkapnya.
