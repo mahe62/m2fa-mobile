@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">m2FA</string>
+    <string name="app_subtitle">Authenticator Pribadi</string>
+    <string name="lock_button_biometric">Buka dengan Biometrik</string>
+    <string name="lock_button_pin">Gunakan PIN perangkat</string>
+    <string name="home_title">Kode OTP</string>
+    <string name="auto_time_warning">Aktifkan Tanggal &amp; waktu otomatis</string>
+    <string name="scanner_subtitle">Arahkan ke QR Export dari Google Authenticator</string>
+    <string name="error_not_migration">QR ini bukan hasil Export dari Google Authenticator.</string>
+    <string name="error_invalid_qr">QR tidak valid. Coba pindai ulang dari layar yang lebih terang.</string>
+    <string name="error_backup_decrypt">Kata sandi salah atau berkas rusak</string>
+    <string name="export_qr_warning">Layar ini berisi secret. Jangan screenshot.</string>
+    <string name="delete_warning">Pastikan Anda masih bisa masuk ke layanan tersebut.</string>
+</resources>

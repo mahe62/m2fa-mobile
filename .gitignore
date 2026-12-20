@@ -1,0 +1,50 @@
+# Gradle & build outputs
+.gradle/
+build/
+**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Local configuration
+local.properties
+
+# Keystores & signing secrets
+*.jks
+*.keystore
+keystore.properties
+
+# Android Studio / IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# Logs & crash reports
+*.log
+hs_err_pid*
+replay_pid*
+
+# OS files
+.DS_Store
+Thumbs.db
+images/1._Layar_Kunci_(Lock_Screen)_2938ca41.jpg
+images/2._Layar_Daftar_OTP_(Home)_dcf14a55.jpg
+images/3._Layar_Pemindai_QR_(Scanner)_bf219b4b.jpg
+images/4._Layar_Pratinjau_Impor_(Import_88af7be2.jpg
+images/5._Layar_Ekspor_-_Pilih_c41d211f.jpg
+images/6._Layar_Tampilan_QR_Ekspor_cb64e51e.jpg
+images/7._Layar_Pemulihan_Data_(Data_b9e19051.jpg
+images/8._Layar_Pengaturan_(Settings)_3cf350b0.jpg
+images/9._Layar_Dialog_Hapus_Akun_58fc68bf.jpg
+images/10._Layar_Backup_-_Buat_037dccf7.jpg
+images.zip
